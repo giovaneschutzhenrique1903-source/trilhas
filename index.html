@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubra trilhas incríveis e explore a natureza.">
+  <title>Trilha — Encontre sua próxima aventura</title>
+  <style>
+    :root {
+      --verde: #123b2a;
+      --verde-claro: #1d5a3e;
+      --amarelo: #f4c542;
+      --texto: #f7f7f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--texto);
+      background: linear-gradient(135deg, var(--verde), #081f17);
+    }
+    header {
+      padding: 24px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      margin: 0;
+      font-size: 1.7rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+    .logo span { color: var(--amarelo); }
+    .hero {
+      min-height: 75vh;
+      padding: 70px 8%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      max-width: 900px;
+    }
+    .tag {
+      color: var(--amarelo);
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: .8rem;
+    }
+    h1 {
+      max-width: 760px;
+      margin: 18px 0;
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      line-height: 1.05;
+    }
+    p {
+      max-width: 560px;
+      color: #d7e2da;
+      font-size: 1.15rem;
+      line-height: 1.7;
+    }
+    .botao {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 15px 25px;
+      border-radius: 8px;
+      background: var(--amarelo);
+      color: #172319;
+      text-decoration: none;
+      font-weight: 800;
+      transition: transform .2s, background .2s;
+    }
+    .botao:hover {
+      transform: translateY(-3px);
+      background: #ffda68;
+    }
+    #trilhas { padding: 40px 8%; }
+    .card {
+      display: block;
+      max-width: 340px;
+      background: var(--verde-claro);
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: var(--texto);
+    }
+    .card img {
+      width: 100%;
+      display: block;
+    }
+    .card h3 {
+      padding: 16px 16px 0;
+      margin: 0;
+    }
+    .card p {
+      padding: 0 16px 16px;
+      margin: 0;
+      color: #d7e2da;
+    }
+    footer {
+      padding: 20px 8%;
+      color: #b9c9bf;
+      font-size: .9rem;
+    }
+    @media (max-width: 600px) {
+      header { padding: 20px 6%; }
+      .hero { padding: 55px 6%; min-height: 70vh; }
+      footer { padding: 20px 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="logo">TRI<span>LHA</span></p>
+  </header>
+  <main class="hero">
+    <span class="tag">Sua próxima aventura começa aqui</span>
+    <h1>Encontre sua próxima aventura!</h1>
+    <p>Descubra trilhas incríveis e explore a natureza. Prepare-se para conhecer novos caminhos, viver experiências e encontrar sua próxima aventura.</p>
+    <a class="botao" href="#trilhas">Explorar trilhas</a>
+  </main>
+  <section id="trilhas">
+    <a href="florestas.html" class="card">
+      <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=800" alt="Paisagem natural">
+      <h3>Florestas</h3>
+      <p>Descubra paisagens verdes e caminhos cercados pela natureza.</p>
+    </a>
+    <a href="redencao.html" class="card">
+      <img src="https://bestguia.com.br/assets/blog/1753087457_1752860858_Foto_Arco_do_triunfo_Parque_Farroupilha_.jpg" alt="Parque da Redenção, em Porto Alegre">
+      <h3>Redenção</h3>
+      <p>O Parque Farroupilha, o pulmão verde de Porto Alegre, com lagos, árvores e trilhas no meio da cidade.</p>
+    </a>
+  </section>
+  <footer>© 2026 Trilha. Explore novos caminhos.</footer>
+</body>
+</html>
